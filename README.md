@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Syeed Arshad 👋
 
-<!--
-**syeedarshad/syeedarshad** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech ECE Student at Vel Tech University
 
-Here are some ideas to get you started:
+💻 AI & Software Developer passionate about building intelligent applications, automation systems, and IoT solutions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Projects
+- JASS AI – Personal AI Assistant
+- StudyFlow AI – AI-Powered Productivity Platform
+- AI Email Assistant – Intelligent Gmail Automation System
+
+## 🛠️ Tech Stack
+Python • FastAPI • JavaScript • SQL • SQLite • HTML • CSS • Git
+
+## 🌱 Currently Learning
+- Agentic AI
+- Full-Stack Development
+- AI Automation
+- IoT Systems
+
+## 📫 Connect With Me
+- GitHub: https://github.com/YOUR_USERNAME
+- LinkedIn: https://www.linkedin.com/in/arshad26/
+- Linktree: https://linktr.ee/syeedarshad
+
+---
+⭐ Always learning, building, and exploring new technologies.
