@@ -19,7 +19,6 @@ Python • FastAPI • JavaScript • SQL • SQLite • HTML • CSS • Git
 - IoT Systems
 
 ## 📫 Connect With Me
-- GitHub: https://github.com/YOUR_USERNAME
 - LinkedIn: https://www.linkedin.com/in/arshad26/
 - Linktree: https://linktr.ee/syeedarshad
 
