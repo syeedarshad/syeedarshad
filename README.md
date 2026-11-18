@@ -5,6 +5,7 @@
 💻 AI & Software Developer passionate about building intelligent applications, automation systems, and IoT solutions.
 
 ## 🚀 Projects
+- Smart Farming Al - Multilingual AI-powered farming assistant using RAG and IBM Granite.
 - JASS AI – Personal AI Assistant
 - StudyFlow AI – AI-Powered Productivity Platform
 - AI Email Assistant – Intelligent Gmail Automation System
