@@ -2,7 +2,7 @@
 
 🎓 B.Tech ECE Student at Vel Tech University
 
-💻 AI & Software Developer passionate about building intelligent applications, automation systems, and IoT solutions.
+Passionate about building intelligent applications, automation systems, and IoT solutions.
 
 ## 🚀 Projects
 - Smart Farming Al - Multilingual AI-powered farming assistant using RAG and IBM Granite.
